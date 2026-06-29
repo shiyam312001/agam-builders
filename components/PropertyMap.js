@@ -61,8 +61,8 @@ export default function PropertyMap({
       if (showRadius && userLocation) {
         circleRef.current = L.circle([userLocation.lat, userLocation.lon], {
           radius: radiusMeters,
-          color: "#0077ED",
-          fillColor: "#0077ED",
+          color: "#1B2F4B",
+          fillColor: "#1B2F4B",
           fillOpacity: 0.06,
           weight: 1.5,
         }).addTo(mapInstanceRef.current);
@@ -103,14 +103,14 @@ export default function PropertyMap({
 
       const defaultIcon = L.divIcon({
         className: "",
-        html: `<div style="width:14px;height:14px;background:#5DD5F3;border:2px solid white;border-radius:50%;box-shadow:0 2px 6px rgba(0,119,237,0.35);"></div>`,
+        html: `<div style="width:14px;height:14px;background:#C5A028;border:2px solid white;border-radius:50%;box-shadow:0 2px 6px rgba(27,47,75,0.35);"></div>`,
         iconSize: [14, 14],
         iconAnchor: [7, 7],
       });
 
       const activeIcon = L.divIcon({
         className: "",
-        html: `<div style="width:18px;height:18px;background:#0077ED;border:2px solid white;border-radius:50%;box-shadow:0 2px 8px rgba(0,119,237,0.45);"></div>`,
+        html: `<div style="width:18px;height:18px;background:#1B2F4B;border:2px solid white;border-radius:50%;box-shadow:0 2px 8px rgba(27,47,75,0.45);"></div>`,
         iconSize: [18, 18],
         iconAnchor: [9, 9],
       });

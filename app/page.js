@@ -3,7 +3,7 @@ import Image from "next/image";
 import SearchBar from "@/components/SearchBar";
 import PropertyCarousel from "@/components/PropertyCarousel";
 import NearbyPropertiesSection from "@/components/NearbyPropertiesSection";
-import { featuredProperties, propertyCategories, siteConfig } from "@/lib/content";
+import { featuredProperties, propertyCategories, siteConfig, testimonials } from "@/lib/content";
 
 export default function HomePage() {
   const featured = featuredProperties.filter((p) => p.sections?.includes("featured"));
@@ -17,31 +17,38 @@ export default function HomePage() {
       <section className="relative min-h-[520px] lg:min-h-[580px] flex items-center">
         <Image
           src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=80"
-          alt="Hero"
+          alt="Agam Builders"
           fill
           className="object-cover"
           priority
         />
         <div
           className="absolute inset-0"
-          style={{ background: "linear-gradient(135deg, rgba(0,91,181,0.92) 0%, rgba(0,119,237,0.82) 100%)" }}
+          style={{ background: "linear-gradient(135deg, rgba(15,26,46,0.94) 0%, rgba(27,47,75,0.88) 100%)" }}
         />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-24 pb-16">
           <div className="max-w-2xl">
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-3">
-              Your <span style={{ color: "var(--yellow)" }}>Perfect Property</span> is Just a Click Away
+              Build Your <span className="text-gold-on-dark">Dream Home</span> with Agam Builders
             </h1>
-            <p className="text-white/80 text-lg mb-8">Find Your Dream Community</p>
+            <p className="text-white/80 text-lg mb-8">
+              Civil Contractors · Architects · Interior Designers · Palacode, Dharmapuri
+            </p>
           </div>
           <SearchBar variant="hero" className="max-w-3xl" />
+          <div className="mt-4">
+            <Link href="/contact" className="btn-yellow text-sm">
+              Get Free Quote — {siteConfig.phone}
+            </Link>
+          </div>
         </div>
       </section>
 
-      {/* Categories */}
+      {/* Services */}
       <section className="py-10 px-4 bg-white">
         <div className="max-w-7xl mx-auto">
           <h2 className="section-title text-center mb-8">
-            Apartments, Independent Houses and More
+            Our Construction & Design Services
           </h2>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             {propertyCategories.map((cat) => (
@@ -59,9 +66,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      <PropertyCarousel title="Featured Properties" properties={featured} />
-      <PropertyCarousel title="Best Choice" properties={best} />
-      <PropertyCarousel title="Hot Selling Properties" properties={hot} />
+      <PropertyCarousel title="Featured Projects" properties={featured} />
+      <PropertyCarousel title="Our Best Work" properties={best} />
+      <PropertyCarousel title="Popular Projects" properties={hot} />
 
       {/* Promo banner */}
       <section className="py-8 px-4">
@@ -71,18 +78,42 @@ export default function HomePage() {
         >
           <div className="text-white max-w-lg">
             <h2 className="text-2xl lg:text-3xl font-bold mb-3">
-              Sell your property <span style={{ color: "var(--yellow)" }}>Faster</span> with{" "}
-              <span style={{ color: "var(--yellow)" }}>{siteConfig.name}</span>
+              Design your dream home in the{" "}
+              <span className="text-gold-on-dark">best budget</span> with{" "}
+              <span className="text-gold-on-dark">{siteConfig.name}</span>
             </h2>
             <p className="text-white/70 text-sm mb-6">
-              Reach thousands of verified buyers and renters across Chennai and Tamil Nadu.
+              Trusted building contractors, architects and interior designers serving Palacode, Dharmapuri and across Tamil Nadu.
             </p>
+            <Link href="/contact" className="btn-yellow">Contact Us Today</Link>
           </div>
-          <div className="text-6xl">🏠</div>
+          <div className="text-6xl">🏗️</div>
         </div>
       </section>
 
-      <PropertyCarousel title="Recent Properties" properties={recent} />
+      <PropertyCarousel title="Recent Projects" properties={recent} />
+
+      {/* Testimonials */}
+      <section className="py-10 px-4 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="section-title text-center mb-2">What Our Clients Say</h2>
+          <p className="section-sub text-center mb-8">Real reviews from satisfied customers</p>
+          <div className="grid md:grid-cols-3 gap-6">
+            {testimonials.map((t) => (
+              <div key={t.name} className="card-white p-6">
+                <div className="flex gap-1 mb-3">
+                  {Array.from({ length: t.rating }).map((_, i) => (
+                    <span key={i} className="text-[var(--gold-dark)] text-sm" aria-hidden="true">★</span>
+                  ))}
+                </div>
+                <p className="text-sm text-[var(--text-muted)] leading-relaxed mb-4">&ldquo;{t.text}&rdquo;</p>
+                <p className="font-semibold text-sm text-[var(--text-dark)]">{t.name}</p>
+                <p className="text-xs text-[var(--text-muted)] mt-1">{t.meta}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Value banners */}
       <section className="py-8 px-4 space-y-4 max-w-7xl mx-auto">
@@ -90,14 +121,14 @@ export default function HomePage() {
           className="rounded-xl p-6 text-center text-white font-semibold text-lg"
           style={{ background: "var(--purple)" }}
         >
-          <span style={{ color: "var(--yellow)" }}>{siteConfig.name}</span> Delivers Genuine Seller & Buyer
+          <span className="text-gold-on-dark">{siteConfig.name}</span> — Trusted Civil Contractors & Builders
         </div>
         <div
           className="rounded-xl p-6 text-center text-white font-semibold text-lg"
           style={{ background: "var(--purple-dark)" }}
         >
-          Make Your Dream Come True With{" "}
-          <span style={{ color: "var(--yellow)" }}>{siteConfig.name}</span>
+          Best place to get a design for your dream home in best budget — Call{" "}
+          <span className="text-gold-on-dark">7010223430</span>
         </div>
       </section>
 

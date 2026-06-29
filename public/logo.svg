@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-  <circle cx="100" cy="100" r="96" fill="#0077ED"/>
-  <circle cx="100" cy="100" r="88" fill="none" stroke="#5DD5F3" stroke-width="3" opacity="0.6"/>
-  <path d="M60 130 L100 55 L140 130 Z" fill="#FFFFFF" opacity="0.95"/>
-  <rect x="82" y="95" width="36" height="35" fill="#0077ED"/>
-  <text x="100" y="168" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="bold">GURU</text>
+  <circle cx="100" cy="100" r="96" fill="#1B2F4B"/>
+  <path d="M72 128 L100 62 L128 128 Z" fill="#1B2F4B" stroke="#C5A028" stroke-width="2"/>
+  <path d="M88 108 L100 82 L112 108 Z" fill="#C5A028"/>
+  <rect x="118" y="108" width="28" height="20" fill="#1B2F4B" stroke="#C5A028" stroke-width="1.5"/>
+  <text x="100" y="158" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="11" font-weight="bold">AGAM</text>
+  <text x="100" y="174" text-anchor="middle" fill="#C5A028" font-family="Arial,sans-serif" font-size="8" font-weight="bold" letter-spacing="2">BUILDERS</text>
 </svg>

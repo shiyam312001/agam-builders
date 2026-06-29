@@ -49,11 +49,8 @@ export default function Navbar({ variant = "default" }) {
           </nav>
 
           <div className="flex items-center gap-3">
-            <Link
-              href="/contact"
-              className="btn-yellow text-sm py-2 px-4 hidden sm:inline-flex"
-            >
-              Enquiry
+            <Link href="/contact" className="btn-yellow text-sm py-2 px-4 hidden sm:inline-flex">
+              Get Quote
             </Link>
          <button
   type="button"

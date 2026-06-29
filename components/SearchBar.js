@@ -55,7 +55,7 @@ export default function SearchBar({
           type="text"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search by locality"
+          placeholder="Search Palacode, Dharmapuri..."
           className="input-field py-2 text-sm flex-1 rounded-lg"
         />
         <button type="submit" className="btn-yellow py-2 px-4 text-sm rounded-lg">
@@ -89,7 +89,7 @@ export default function SearchBar({
           type="text"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search by City, Locality, Project"
+          placeholder="Search Palacode, Dharmapuri, locality..."
           className="flex-1 border-0 outline-none text-sm py-2 bg-transparent"
         />
       </div>

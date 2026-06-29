@@ -14,7 +14,7 @@ export default function ContactPage() {
           <p className="section-label mb-3">Talk to Us</p>
           <h1 className="text-3xl font-bold">Get in Touch</h1>
           <p className="text-[var(--text-muted)] mt-2 max-w-lg mx-auto">
-            Have a property question? We&apos;ll get back within 24 hours.
+            Planning a new home or renovation? Contact Agam Builders — we respond within 24 hours.
           </p>
         </div>
 
@@ -38,10 +38,13 @@ export default function ContactPage() {
                 </div>
                 <select className="select-field w-full" value={form.interest} onChange={(e) => setForm({ ...form, interest: e.target.value })}>
                   <option value="">I&apos;m Looking For</option>
+                  <option value="residential">Residential Construction</option>
+                  <option value="interior">Interior Design</option>
+                  <option value="architecture">Architecture & Planning</option>
+                  <option value="commercial">Commercial Project</option>
+                  <option value="renovation">Renovation / Remodeling</option>
                   <option value="buy">Buy Property</option>
                   <option value="rent">Rent Property</option>
-                  <option value="sell">Sell Property</option>
-                  <option value="construction">Construction</option>
                 </select>
                 <textarea rows={4} placeholder="Message" className="input-field resize-none" value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} />
                 <button type="submit" className="btn-yellow w-full">Send Enquiry</button>

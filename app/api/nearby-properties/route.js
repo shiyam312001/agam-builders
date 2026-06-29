@@ -66,7 +66,7 @@ function parsePropertyElements(elements) {
         title: name,
         location: tags["addr:city"]
           ? `${tags["addr:street"] || name}, ${tags["addr:city"]}`
-          : tags["addr:street"] || "Chennai Area",
+          : tags["addr:street"] || "Palacode Area",
         type: tags.shop === "estate_agent" ? "Office" : "Nearby",
         building: formatBuildingType(tags),
         lat,

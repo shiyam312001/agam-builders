@@ -3,9 +3,9 @@ import SiteHeader from "@/components/SiteHeader";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "Guru Construction | We Build Your Dream Home",
+  title: "Agam Builders | Civil Contractors, Architects & Interior Designers",
   description:
-    "Premium real estate and construction services in Chennai & Tamil Nadu. CMDA approved projects, residential & commercial.",
+    "Agam Builders — trusted civil contractors, builders, architects and interior designers in Palacode, Dharmapuri, Tamil Nadu. Call 7010223430.",
 };
 
 export default function RootLayout({ children }) {

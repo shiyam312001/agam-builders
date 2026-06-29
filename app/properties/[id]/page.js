@@ -8,7 +8,7 @@ import PropertyCarousel from "@/components/PropertyCarousel";
 import NearbyAreaPanel from "@/components/NearbyAreaPanel";
 import { getPropertyById, featuredProperties } from "@/lib/content";
 
-const TABS = ["Overview", "Guru Score", "Features", "Property Description", "Activity", "Nearby Highlights"];
+const TABS = ["Overview", "Agam Score", "Features", "Property Description", "Activity", "Nearby Highlights"];
 
 export default function PropertyDetailPage() {
   const params = useParams();
@@ -123,14 +123,14 @@ export default function PropertyDetailPage() {
               )}
             </div>
 
-            {/* Guru Score */}
-            {(activeTab === "Overview" || activeTab === "Guru Score") && (
+            {/* Agam Score */}
+            {(activeTab === "Overview" || activeTab === "Agam Score") && (
               <div
                 className="card-white p-6"
-                style={{ border: "2px solid rgba(0,119,237,0.15)" }}
+                style={{ border: "2px solid rgba(27,47,75,0.15)" }}
               >
                 <h3 className="font-semibold mb-4 flex items-center gap-2">
-                  Guru Property Score
+                  Agam Property Score
                   <span className="badge-tag">{property.score}/100</span>
                 </h3>
                 <div className="grid sm:grid-cols-4 gap-4">

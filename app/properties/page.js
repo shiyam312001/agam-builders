@@ -50,7 +50,7 @@ function PropertiesContent() {
           <div>
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
               <div>
-                <h1 className="section-title">Featured Properties Available</h1>
+                <h1 className="section-title">Our Projects</h1>
                 <p className="text-sm text-[var(--text-muted)] mt-1">
                   {filtered.length} properties found
                   {filters.query && ` for "${filters.query}"`}
@@ -65,7 +65,7 @@ function PropertiesContent() {
                 <option value="price-low">Price: Low to High</option>
                 <option value="price-high">Price: High to Low</option>
                 <option value="recent">Most Recent</option>
-                <option value="score">Guru Score</option>
+                <option value="score">Agam Score</option>
               </select>
             </div>
 

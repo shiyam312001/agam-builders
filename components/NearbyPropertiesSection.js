@@ -92,7 +92,7 @@ export default function NearbyPropertiesSection() {
               {locationStatus === "granted" && userLocation
                 ? "Showing listings, hospitals, schools & more near your current location"
                 : locationStatus === "denied"
-                  ? "Location access denied — showing Chennai area. Enable location for accurate results."
+                  ? "Location access denied — showing Palacode, Dharmapuri area. Enable location for accurate results."
                   : locationStatus === "loading"
                     ? "Detecting your location…"
                     : "Explore nearby listings and local amenities"}
@@ -125,7 +125,7 @@ export default function NearbyPropertiesSection() {
             />
             <div className="flex flex-wrap gap-3 mt-3 text-xs text-[var(--text-muted)]">
               <span className="flex items-center gap-1"><span className="inline-block w-3 h-3 rounded-full bg-[#2563eb] border border-white" /> You</span>
-              <span className="flex items-center gap-1"><span className="inline-block w-3 h-3 rounded-full bg-[#5DD5F3] border border-white" /> Property</span>
+              <span className="flex items-center gap-1"><span className="inline-block w-3 h-3 rounded-full bg-[#C5A028] border border-white" /> Property</span>
               <span className="flex items-center gap-1">🏥 Hospital</span>
               <span className="flex items-center gap-1">🏫 School</span>
               <span className="flex items-center gap-1">🛒 Market</span>
@@ -153,7 +153,7 @@ export default function NearbyPropertiesSection() {
                 <ul className="space-y-2">
                   {livability.highlights.map((line) => (
                     <li key={line} className="text-sm text-[var(--text-muted)] flex gap-2">
-                      <span className="text-[var(--yellow)]">✓</span>
+                      <span className="text-[var(--gold)]" aria-hidden="true">✓</span>
                       {line}
                     </li>
                   ))}
